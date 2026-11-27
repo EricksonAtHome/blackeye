@@ -23,6 +23,7 @@ Related projects:
 
 - [Binance Email Support clone](https://github.com/EricksonAtHome/bes)
 - [UTS7 (User Tracking System 7)](https://github.com/EricksonAtHome/UTS7)
+- [Phylena's Cerebrum Ai Model for hacking)](https://github.com/EricksonAtHome/Cerebrum.model)
 
 ## Requirements
 
